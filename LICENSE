@@ -1,0 +1,73 @@
+Arahis Dynamic Island License
+Copyright (c) 2026 Katori. All rights reserved except as stated below.
+
+ENGLISH
+
+1. Use. You may download, install and use Arahis Dynamic Island ("the
+   Software") free of charge, for personal or work purposes.
+
+2. Sharing. You may share unmodified copies of the Software for free,
+   provided this license and the original name and author are kept and
+   a link to the original repository is given:
+   https://github.com/katori-arahis/ArahisDynamicIsland
+
+3. Source code. You may read and modify the source code for your own
+   use and suggest changes back (issues, pull requests). Publishing a
+   modified version requires the author's written permission.
+
+4. You may NOT:
+   a) sell the Software or any part of it, or charge for access to it,
+      including bundles, paid "premium" versions or paid downloads;
+   b) distribute the Software or a modified version under a different
+      name, or present it as your own work;
+   c) remove or change the author, copyright or license notices;
+   d) use the names "Arahis" and "Arahis Dynamic Island" or the logo
+      for other products without permission.
+
+5. Third-party components included in or downloaded by the Software
+   (for example NAudio, Whisper.net, ZXing.Net, WebView2, FFmpeg) are
+   covered by their own licenses.
+
+6. No warranty. The Software is provided "as is", without warranty of
+   any kind. The author is not liable for any damage or data loss
+   arising from its use.
+
+7. Any use not explicitly allowed above requires the author's
+   permission. Contact: https://github.com/katori-arahis
+
+------------------------------------------------------------------------
+
+РУССКИЙ (перевод; при расхождении действует английский текст)
+
+1. Использование. Arahis Dynamic Island («Программу») можно бесплатно
+   скачивать, устанавливать и использовать — дома или по работе.
+
+2. Распространение. Можно бесплатно делиться неизменёнными копиями,
+   если сохранены эта лицензия, название и автор и есть ссылка на
+   исходный репозиторий:
+   https://github.com/katori-arahis/ArahisDynamicIsland
+
+3. Исходный код. Можно читать и менять код для себя и предлагать
+   изменения автору (issues, pull requests). Публиковать изменённую
+   версию — только с письменного разрешения автора.
+
+4. НЕЛЬЗЯ:
+   а) продавать Программу или её части и брать плату за доступ к ней,
+      в том числе в сборках, платных «премиум»-версиях и платных
+      загрузках;
+   б) распространять Программу или изменённую версию под другим
+      названием или выдавать её за свою работу;
+   в) удалять или менять сведения об авторе, авторских правах и
+      лицензии;
+   г) использовать названия «Arahis», «Arahis Dynamic Island» и логотип
+      для других продуктов без разрешения.
+
+5. Сторонние компоненты, входящие в Программу или скачиваемые ею
+   (например NAudio, Whisper.net, ZXing.Net, WebView2, FFmpeg),
+   распространяются по своим лицензиям.
+
+6. Без гарантий. Программа предоставляется «как есть». Автор не несёт
+   ответственности за ущерб или потерю данных при её использовании.
+
+7. Всё, что прямо не разрешено выше, — только с разрешения автора.
+   Связь: https://github.com/katori-arahis
